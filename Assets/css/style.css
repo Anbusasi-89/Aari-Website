@@ -1,0 +1,240 @@
+/* CSS Style for Aari work website */
+/* Reset default browser spacing */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/*test*/
+.test{
+  text-decoration: none;
+  position: relative;
+  color: white;
+}
+
+.test::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: white;
+  transform: scaleX(0);
+  transition: transform 0.3s ease-out;
+}
+
+.test:hover::after {
+  transform: scaleX(1);
+}
+
+/* Top Header Styling */
+.main{
+    width:90%;
+    margin:auto;
+}
+.topheader1{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+}
+.topheader1 img{
+    width:250px;
+}
+.topheader2{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+    width:55%;
+    align-items:flex-end;
+    flex-wrap:wrap;
+
+}
+.headerstyle1{
+    font-size:24px;
+    margin:30px 20px 10px 10px;
+    color: purple;
+}
+.subheader1,.subheader2{
+    color:purple;
+    font-size: 1.5rem;
+}
+/* Navigation Header Styling */
+.custom-nav{
+    background-color:purple;
+}
+.login-btn{
+    background: #ffffff !important;
+    border-radius:10px !important;
+    padding:10px !important;
+    margin-right:70px;
+}
+/*Images */
+.homeaari{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+.aariimg{
+    width:250px;
+    height:80vh;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:10px;
+
+}
+.aariimg img{
+    width:100%;
+    height:100%;
+    border-radius:20px;
+}
+.aariimg img:hover{
+    transition:ease-in-out 0.3s;
+    scale:1.5;
+}
+/* Lotus Work Container Section */
+.lotus-title {
+    color: purple;
+    font-size: 2rem;
+}
+
+.lotus-text {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: black;
+    align-items:start;
+}
+
+.lotus-img {
+    border: 4px solid purple;
+    width:250px;
+    height:10vh;
+    border-radius:30px;
+    overlay: auto;
+    margin-top:2px;
+}
+/* Top image1 */
+.img-top {
+    position: relative;
+    z-index: 1;          /* Bring it to the front */
+    margin-bottom: -100px; /* Pull it downward to overlap */
+}
+
+/* Bottom image2 */
+.img-bottom {
+    position: relative;
+    z-index: 2;          /* Behind the top image */
+    margin-top: -20px;
+    margin-left:10%;    /* Push it down slightly */
+}
+.lotus-contactbtn{
+    background-color:#EDF0F2 !important;
+    color:purple !important;
+    border:none !important;
+}
+
+/* Why Choose us section */
+.icon-box{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    color:purple;
+    border:solid 2px purple;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.info-card{
+    border-top:solid 2px gray;
+    border-left:solid 2px gray;
+    border-bottom:solid 5px gray;
+    border-right:solid 5px gray;
+    transition: ease 0.3s;
+    width:80%;
+}
+.info-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 4px 20px rgba(0,0,0,0.1);
+    background-color:gray;
+}
+.needle-img{
+    width:60%;
+    margin-left:15%;
+}
+.card-text{
+    font-size:20px;
+}
+
+/* Footer Section */
+.footer-section{
+    background-color:purple;
+}
+.footer-title{
+    color:white;
+    margin-left:80px;
+}
+.footer-text{
+    color:white;
+    font-size:20px;
+    margin-left:10px;
+}
+.footer-links{
+    color:white;
+    align-items:center;
+    font-size:20px;
+    margin-left:80px;
+}
+.footerstyle1{
+    color:white;
+    font-size:20px;
+    margin-left:28px;
+}
+.footer-icon{
+    color:white;
+    margin-left:80px;
+}
+.logo{
+    width:250px;
+    height:100px;
+    color:dark purple;
+}
+/* Media Queries for Responsiveness */
+/* Tablet Device */
+@media only screen and (max-width: 768px){
+   .topheader1{
+        display:block;
+        text-align:center;
+    }
+    .topheader2{
+        display:block;
+        width:100%;
+        text-align:center;
+        margin: 10px;
+    }
+    .navigation{
+        display:block;
+    }
+}
+
+/* Mobile Device */
+@media only screen and (max-width:330px){
+    .topheader1{
+        display:block;
+        text-align:center;
+    }
+    .topheader2{
+        display:block;
+        width:100%;
+        text-align:center;
+        margin: 10px;
+    }
+    .navigation{
+        display:block;
+    }
+}
+
+
+

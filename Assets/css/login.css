@@ -1,0 +1,29 @@
+/* CSS Style for Aari work website - Login and Registration */
+/* Reset default browser spacing */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+/*SignUp Styling*/
+.login-input {
+    border: 2px solid purple !important;
+    border-radius: 8px;
+    padding: 10px !important;
+    width:60% !important;
+    height:8vh !important;
+}
+.login-form{
+    margin:40%;;
+}
+
+.login-submitbtn{
+    margin-left:15px !important;
+    background-color:gray !important;
+    color:purple !important;
+    
+}
+.signupbtn{
+    color:purple !important;
+    text-decoration:none;
+}

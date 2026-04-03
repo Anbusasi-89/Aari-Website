@@ -1,0 +1,56 @@
+/* CSS Style for Aari work website */
+/* Reset default browser spacing */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Contact Us section styling */
+.contact-input {
+    border: 2px solid purple !important;
+    border-radius: 8px;
+    padding: 10px !important;
+    width:80% !important;
+    height:8vh !important;
+}
+.btn-contact{
+    border-radius:10px !important;
+    color:purple !important;
+    background-color:gray !important;
+    width:60% !important;
+    align-items:center !important;
+}
+
+.form-section{
+    border: 2px solid gray;
+    padding:30px;
+    border-radius:10px;
+}
+
+.contact-title{
+    font-size:40px;
+    margin-top:20px;
+}
+.contact-img{
+    max-width:90%;
+    margin-top:20px;
+    margin-right:300px;
+}
+.contact-subtext{
+    font-size:30px;
+    margin-top:20px;
+    margin-left:60px;
+}
+.phone-icon{
+    font-size:3rem;
+    align-items:center;
+    margin-left:90px;
+
+}
+.envelope-icon{
+    margin-left:300px;
+    align-items:center;
+    font-size:3rem;
+
+}
